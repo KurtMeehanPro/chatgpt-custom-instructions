@@ -1,5 +1,9 @@
 # ChatGPT Custom Instructions
 
+## Background
+
+The project began with a simple problem: I found myself repeatedly asking for the same kinds of information in the same format. Rather than continue restating those requirements in every conversation, I formalized them into reusable functions and routines. The result is a small instruction system that defines specific behaviors, output formats, and reusable routines that can be invoked consistently across conversations.
+
 ## tl;dr
 
 This repository contains a version-controlled set of simple, custom instructions I developed for working with ChatGPT.
@@ -31,10 +35,6 @@ As of October 2nd, 2026, these settings are found in this location along with de
 At that location, the following text can be found:
 
 `"Codex instructions - Edit the AGENTS.md file on the selected machine. Repository instructions may also apply.` [Learn more](https://learn.chatgpt.com/docs/agent-configuration/agents-md#create-global-guidance)"
-
-## Background
-
-The project began with a simple problem: I found myself repeatedly asking for the same kinds of information in the same format. Rather than continue restating those requirements in every conversation, I formalized them into reusable functions and routines. The result is a small instruction system that defines specific behaviors, output formats, and reusable routines that can be invoked consistently across conversations.
 
 ## Approach
 
